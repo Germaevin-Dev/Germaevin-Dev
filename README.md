@@ -1,16 +1,48 @@
-## Hi there 👋
+# 👋 Hi There, I'm Germaevin
 
-<!--
-**Germaevin-Dev/Germaevin-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a *Software Engineer* focused on building practical, efficient, and scalable solutions.  
+I care about clean code, solid logic, and continuous improvement.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I’m Currently Working On
+- Strengthening my core software engineering skills  
+- Building and refining personal and academic projects  
+- Exploring system design, automation, and problem-solving patterns  
+- Developing discipline and consistency in *Forex trading systems*
+
+---
+
+## 🛠 Tools & Technologies
+*Languages & Markup*
+- HTML, CSS, JavaScript
+- Python
+- SQL
+
+*Frameworks & Libraries*
+- Basic frontend frameworks (as needed)
+- Backend fundamentals
+
+*Tools & Platforms*
+- Git & GitHub
+- VS Code
+- Linux
+- Chrome DevTools
+
+---
+
+## 🎯 Interests
+- Software Engineering best practices  
+- Problem solving & algorithms  
+- System thinking and logic-based trading  
+- Continuous learning and self-improvement  
+
+---
+
+## 📫 How to Reach Me
+- GitHub: [https://github.com/Germaevin-Dev](https://github.com/Germaevin-Dev)
+- Email: ndzegermaevin@gmail.com
+
+---
+
+> Always learning. Always building.
