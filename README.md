@@ -16,7 +16,7 @@ I care about clean code, solid logic, and continuous improvement.
 ## 🛠 Tools & Technologies
 *Languages & Markup*
 - HTML, CSS, JavaScript
-- Python
+- React
 - SQL
 
 *Frameworks & Libraries*
@@ -26,7 +26,7 @@ I care about clean code, solid logic, and continuous improvement.
 *Tools & Platforms*
 - Git & GitHub
 - VS Code
-- Linux
+- Slack
 - Chrome DevTools
 
 ---
