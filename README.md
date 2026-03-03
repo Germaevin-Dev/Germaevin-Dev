@@ -43,7 +43,7 @@ I care about clean code, solid logic, and continuous improvement.
 - GitHub: [https://github.com/Germaevin-Dev](https://github.com/Germaevin-Dev)
 - Email: ndzegermaevin@gmail.com
 - Linkend: [https://www.linkedin.com/in/germaevin-dev](https://www.linkedin.com/in/germaevin-dev)
-- website: https://germaevin-dev-portfolio-website.netlify.app/
+  
 
 ---
 
